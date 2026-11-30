@@ -2,8 +2,8 @@
     <string name="app_name">OrngIsland</string>
 
     <!-- Accessibility Service -->
-    <string name="overlay_service_label">Dynamic Island</string>
-    <string name="overlay_service_description">Dynamic Island accessibility service</string>
+    <string name="overlay_service_label">OrngIsland</string>
+    <string name="overlay_service_description">Orngisland accessibility service</string>
 
     <!-- Notification Service -->
     <string name="notification_service_label">Notification Service</string>
